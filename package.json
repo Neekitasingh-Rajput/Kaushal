@@ -1,0 +1,23 @@
+{
+  "name": "kaushal",
+  "version": "1.0.0",
+  "description": "Skills, training and competency management (MERN)",
+  "scripts": {
+    "setup": "npm install && npm install --prefix server && npm install --prefix client && node scripts/setup-env.js",
+    "seed": "npm run seed --prefix server",
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "test": "npm test --prefix server",
+    "build": "npm run build --prefix client",
+    "lint": "client/node_modules/.bin/oxlint client/src server --ignore-pattern node_modules"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.5"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  }
+}
